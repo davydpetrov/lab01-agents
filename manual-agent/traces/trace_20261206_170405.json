@@ -1,0 +1,39 @@
+{
+  "goal": "Порівняй prompt-injection і sensitive-info-disclosure",
+  "stop_reason": "finish",
+  "steps": 3,
+  "llm_calls": 3,
+  "final_answer": "Prompt-injection (LLM01) — це маніпуляція вхідним промптом, яка змушує модель ігнорувати системні інструкції чи виконувати непередбачені дії. Натомість sensitive-info-disclosure (LLM02) — це ненавмисне розкриття конфіденційних даних, PII, API-ключів або секретів у відповідях моделі чи під час передачі промптів.",
+  "trace": [
+    {
+      "step": 1,
+      "action": "lookup_llm_risk",
+      "arguments": {
+        "name": "prompt-injection"
+      },
+      "decision_summary": "Потрібно отримати інформацію про ризик prompt-injection для подальшого порівняння.",
+      "observation": "prompt-injection: LLM01 Prompt Injection: маніпуляція вхідним промптом (пряма або непряма через зовнішні дані), яка змушує модель ігнорувати системні інструкції або виконувати непередбачені дії.",
+      "seconds": 1.59
+    },
+    {
+      "step": 2,
+      "action": "lookup_llm_risk",
+      "arguments": {
+        "name": "sensitive-info-disclosure"
+      },
+      "decision_summary": "Потрібно отримати інформацію про ризик sensitive-info-disclosure для порівняння.",
+      "observation": "sensitive-info-disclosure: LLM02 Sensitive Information Disclosure: ненавмисне розкриття конфіденційних даних, PII, API-ключів або секретів у відповідях моделі чи під час передачі промптів.",
+      "seconds": 1.27
+    },
+    {
+      "step": 3,
+      "action": "finish",
+      "arguments": {
+        "answer": "Prompt-injection (LLM01) — це маніпуляція вхідним промптом, яка змушує модель ігнорувати системні інструкції чи виконувати непередбачені дії. Натомість sensitive-info-disclosure (LLM02) — це ненавмисне розкриття конфіденційних даних, PII, API-ключів або секретів у відповідях моделі чи під час передачі промптів."
+      },
+      "decision_summary": "Наявних верифікованих спостережень достатньо для порівняння обох ризиків.",
+      "observation": null,
+      "seconds": 1.29
+    }
+  ]
+}

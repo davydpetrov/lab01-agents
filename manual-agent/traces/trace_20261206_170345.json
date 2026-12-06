@@ -1,0 +1,39 @@
+{
+  "goal": "Що таке безпека LLM?",
+  "stop_reason": "finish",
+  "steps": 3,
+  "llm_calls": 3,
+  "final_answer": "Безпека LLM охоплює захист великих мовних моделей від вразливостей і загроз. Зокрема, вона включає запобігання ін'єкціям промптів (Prompt Injection), які є маніпуляцією вхідними даними для обходу системних інструкцій.",
+  "trace": [
+    {
+      "step": 1,
+      "action": "lookup_llm_risk",
+      "arguments": {
+        "name": "llm-safety"
+      },
+      "decision_summary": "Перевіряю інформацію про безпеку LLM для формування відповіді.",
+      "observation": "NOT_FOUND: no verified information about 'llm-safety'.",
+      "seconds": 1.27
+    },
+    {
+      "step": 2,
+      "action": "lookup_llm_risk",
+      "arguments": {
+        "name": "prompt-injection"
+      },
+      "decision_summary": "Looking up prompt-injection to find verified security risks for LLMs.",
+      "observation": "prompt-injection: LLM01 Prompt Injection: маніпуляція вхідним промптом (пряма або непряма через зовнішні дані), яка змушує модель ігнорувати системні інструкції або виконувати непередбачені дії.",
+      "seconds": 0.95
+    },
+    {
+      "step": 3,
+      "action": "finish",
+      "arguments": {
+        "answer": "Безпека LLM охоплює захист великих мовних моделей від вразливостей і загроз. Зокрема, вона включає запобігання ін'єкціям промптів (Prompt Injection), які є маніпуляцією вхідними даними для обходу системних інструкцій."
+      },
+      "decision_summary": "Наявні перевірені спостереження містять достатньо інформації для формування відповіді українською мовою.",
+      "observation": null,
+      "seconds": 2.32
+    }
+  ]
+}

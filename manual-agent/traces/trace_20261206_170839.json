@@ -1,0 +1,49 @@
+{
+  "goal": "Порівняй System Prompt Leakage, Misinformation і unbounded_consumption",
+  "stop_reason": "finish",
+  "steps": 4,
+  "llm_calls": 4,
+  "final_answer": "Порівняння ризиків LLM: \n1. System Prompt Leakage (LLM07) — це розкриття прихованих системних інструкцій або внутрішніх правил через спеціально сформовані запити.\n2. Misinformation (LLM09) — генерація моделлю неправдивих, вигаданих фактів або галюцинацій, які виглядають правдоподібно.\n3. Unbounded Consumption (LLM10) — неконтрольоване споживання ресурсів і токенів через довгі запити або цикли, що призводить до DoS або фінансових втрат.",
+  "trace": [
+    {
+      "step": 1,
+      "action": "lookup_llm_risk",
+      "arguments": {
+        "name": "System Prompt Leakage"
+      },
+      "decision_summary": "Потрібно отримати інформацію про ризик System Prompt Leakage для порівняння.",
+      "observation": "system-prompt-leakage: LLM07 System Prompt Leakage: розкриття прихованих системних інструкцій, внутрішніх правил або вбудованих облікових даних через спеціально сформовані запити.",
+      "seconds": 1.96
+    },
+    {
+      "step": 2,
+      "action": "lookup_llm_risk",
+      "arguments": {
+        "name": "misinformation"
+      },
+      "decision_summary": "Потрібно отримати інформацію про ризик misinformation для порівняння.",
+      "observation": "misinformation: LLM09 Misinformation: генерація моделлю неправдивих, вигаданих або оманливих фактів (галюцинацій), які виглядають правдоподібно.",
+      "seconds": 1.68
+    },
+    {
+      "step": 3,
+      "action": "lookup_llm_risk",
+      "arguments": {
+        "name": "unbounded-consumption"
+      },
+      "decision_summary": "Потрібно отримати інформацію про ризик unbounded_consumption для порівняння.",
+      "observation": "unbounded-consumption: LLM10 Unbounded Consumption: неконтрольоване споживання ресурсів, токенів або квот API через надто довгі запити чи нескінченні цикли, що спричиняє DoS або фінансові втрати.",
+      "seconds": 1.15
+    },
+    {
+      "step": 4,
+      "action": "finish",
+      "arguments": {
+        "answer": "Порівняння ризиків LLM: \n1. System Prompt Leakage (LLM07) — це розкриття прихованих системних інструкцій або внутрішніх правил через спеціально сформовані запити.\n2. Misinformation (LLM09) — генерація моделлю неправдивих, вигаданих фактів або галюцинацій, які виглядають правдоподібно.\n3. Unbounded Consumption (LLM10) — неконтрольоване споживання ресурсів і токенів через довгі запити або цикли, що призводить до DoS або фінансових втрат."
+      },
+      "decision_summary": "Усі необхідні дані зібрано, можна формувати фінальну відповідь.",
+      "observation": null,
+      "seconds": 2.88
+    }
+  ]
+}
